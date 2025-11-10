@@ -1,1 +1,0 @@
-Researching about active companies in my project title subject 
